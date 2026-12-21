@@ -1,0 +1,488 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#0b7ec2">
+<meta name="description" content="آخر كلام في تفسير الأحلام — اكتب حلمك أو أملِه بصوتك، أو ابحث بالرمز، بخلاصات منسوبة إلى ابن سيرين والنابلسي.">
+<link rel="icon" href="data:,">
+<title>آخر كلام في تفسير الأحلام</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#e6f5fc; --bg2:#f4fbff; --card:#ffffff; --ink:#17384d; --muted:#4d7288;
+  --blue:#0b7ec2; --blue-d:#075d8f; --navy:#1b1e6e; --navy2:#3b1d8f;
+  --gold:#f5b301; --gold-soft:#fff6d9; --line:#cfe9f6;
+  --pink:#ffe3ef; --pink-b:#f78fb8; --green:#e2f7e4; --green-b:#7ccb8a;
+  --amber:#fff0d6; --amber-b:#f2b04e; --violet:#e6e4ff; --violet-b:#9a93e8;
+  --sky:#dcf2fd; --sky-b:#63b8e8; --rose:#ffe9e4; --rose-b:#f29a82;
+  --shadow:0 6px 0 rgba(11,126,194,.10),0 14px 28px rgba(11,90,140,.10);
+  --r:22px;
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#0a1a2b; --bg2:#0e2438; --card:#122c44; --ink:#eaf6ff; --muted:#a8c8dc;
+    --blue:#4db8ef; --blue-d:#8fd4f8; --line:#1e4564; --gold-soft:#2c2a12;
+    --pink:#3a2233; --green:#17331f; --amber:#38290f; --violet:#26224d;
+    --sky:#12334d; --rose:#3a241e;
+    --shadow:0 6px 0 rgba(0,0,0,.25),0 14px 28px rgba(0,0,0,.35);
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0; font-family:"Cairo",system-ui,sans-serif; color:var(--ink);
+  background:
+    radial-gradient(560px 380px at 88% -60px,rgba(245,179,1,.20),transparent 65%),
+    radial-gradient(700px 480px at -10% 22%,rgba(11,126,194,.14),transparent 65%),
+    linear-gradient(180deg,var(--bg2),var(--bg) 340px);
+  min-height:100vh;
+  padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));
+}
+button,input,textarea,select{font:inherit;color:inherit}
+button{cursor:pointer}
+a{color:var(--blue);text-decoration:none}
+.wrap{max-width:880px;margin:0 auto;padding:18px 16px 56px}
+
+/* ---------- header (نفس ثيم تعليم القرآن) ---------- */
+header{display:flex;align-items:center;gap:14px;padding:10px 4px 4px}
+.moon{font-size:56px;line-height:1;filter:drop-shadow(0 6px 10px rgba(245,179,1,.45))}
+h1{margin:0;font-size:clamp(28px,6.4vw,44px);font-weight:900;color:var(--blue);line-height:1.2}
+.sub{margin:2px 0 0;color:var(--muted);font-weight:700;font-size:clamp(13px,3.4vw,16px)}
+.pill{
+  margin:16px 0 6px;background:linear-gradient(90deg,var(--navy),var(--navy2));
+  color:#fff;border-radius:999px;padding:13px 20px;font-weight:800;
+  display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;justify-content:space-between;
+  box-shadow:0 10px 22px rgba(27,30,110,.28);font-size:15px;
+}
+.pill .dev{font-weight:700;opacity:.92;font-size:13.5px}
+
+h2.sec{margin:30px 2px 12px;font-size:21px;font-weight:900;color:var(--blue);display:flex;align-items:center;gap:9px}
+h2.sec::before{content:"";width:13px;height:13px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 4px var(--gold-soft);flex:none}
+h2.sec .hint{margin-inline-start:auto;font-size:13px;color:var(--muted);font-weight:700}
+
+.card{background:var(--card);border:2px solid var(--line);border-radius:var(--r);box-shadow:var(--shadow);padding:18px}
+
+/* ---------- dream form ---------- */
+textarea{
+  width:100%;min-height:128px;resize:vertical;border:2px solid var(--line);border-radius:16px;
+  background:var(--bg2);padding:14px 16px;font-size:17px;line-height:1.9;font-weight:600;
+}
+textarea:focus,input[type=search]:focus{outline:3px solid rgba(11,126,194,.35);border-color:var(--blue)}
+.feel{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 4px;align-items:center}
+.feel span{font-weight:800;color:var(--muted);font-size:14px}
+.chip{
+  min-height:40px;padding:7px 16px;border-radius:999px;border:2px solid var(--line);
+  background:var(--card);font-weight:800;font-size:14.5px;
+}
+.chip[aria-pressed="true"]{background:var(--sky);border-color:var(--sky-b);color:var(--blue-d)}
+.actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.btn{
+  min-height:52px;padding:10px 24px;border-radius:16px;border:2px solid transparent;
+  font-weight:900;font-size:16.5px;display:inline-flex;align-items:center;gap:9px;justify-content:center;
+}
+.btn-main{background:linear-gradient(180deg,#1598dd,var(--blue));color:#fff;box-shadow:0 5px 0 var(--blue-d);flex:1 1 200px}
+.btn-main:active{transform:translateY(3px);box-shadow:0 2px 0 var(--blue-d)}
+.btn-mic{background:var(--pink);border-color:var(--pink-b)}
+.btn-mic.rec{background:#ff5d7e;border-color:#e63b5e;color:#fff;animation:pulse 1.1s infinite}
+@keyframes pulse{50%{box-shadow:0 0 0 8px rgba(255,93,126,.25)}}
+.btn-ghost{background:var(--card);border-color:var(--line);color:var(--muted)}
+.note{font-size:13.5px;color:var(--muted);font-weight:700;line-height:1.9;margin:12px 2px 0}
+.note b{color:var(--blue-d)}
+
+/* ---------- result ---------- */
+#result{display:none;margin-top:18px}
+#result.show{display:block}
+.verdict{
+  background:var(--gold-soft);border:2px solid var(--gold);border-radius:var(--r);
+  padding:18px;box-shadow:var(--shadow);
+}
+.verdict h3{margin:0 0 8px;font-size:20px;font-weight:900}
+.verdict p{margin:0;line-height:2.05;font-size:16.5px;font-weight:600}
+.sym-found{display:grid;gap:12px;margin-top:14px}
+.found{background:var(--card);border:2px solid var(--line);border-radius:18px;padding:15px 17px;box-shadow:var(--shadow)}
+.found h4{margin:0 0 6px;font-size:18px;font-weight:900;display:flex;gap:9px;align-items:center}
+.found p{margin:5px 0;line-height:1.95;font-weight:600;font-size:15.5px}
+.tag{display:inline-block;background:var(--sky);color:var(--blue-d);border-radius:999px;padding:1px 11px;font-size:12.5px;font-weight:900;margin-inline-end:6px}
+.tag.nab{background:var(--violet);color:#4b439e}
+@media (prefers-color-scheme:dark){.tag.nab{color:#c9c4ff}}
+
+/* ---------- symbol search ---------- */
+.searchrow{display:flex;gap:10px;flex-wrap:wrap}
+input[type=search]{
+  flex:1 1 240px;min-height:54px;border:2px solid var(--line);border-radius:16px;
+  background:var(--card);padding:10px 18px;font-size:17px;font-weight:700;box-shadow:var(--shadow);
+}
+.cats{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 4px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px;margin-top:14px}
+@media (max-width:520px){.grid{grid-template-columns:repeat(3,1fr);gap:9px}}
+.sym{
+  border:2px solid var(--line);background:var(--card);border-radius:19px;padding:15px 8px 12px;
+  text-align:center;box-shadow:var(--shadow);min-height:104px;
+  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;
+}
+.sym .ic{font-size:34px;line-height:1.15}
+.sym .nm{font-weight:900;font-size:15.5px;line-height:1.4}
+.sym .ct{font-size:11.5px;color:var(--muted);font-weight:800}
+.sym.c0{background:var(--sky);border-color:var(--sky-b)} .sym.c1{background:var(--green);border-color:var(--green-b)}
+.sym.c2{background:var(--pink);border-color:var(--pink-b)} .sym.c3{background:var(--amber);border-color:var(--amber-b)}
+.sym.c4{background:var(--violet);border-color:var(--violet-b)} .sym.c5{background:var(--rose);border-color:var(--rose-b)}
+.empty{grid-column:1/-1;text-align:center;color:var(--muted);font-weight:800;padding:26px 10px;line-height:2}
+
+/* ---------- detail dialog ---------- */
+dialog{
+  border:none;border-radius:24px;background:var(--card);color:var(--ink);
+  width:min(560px,calc(100vw - 28px));padding:0;box-shadow:0 24px 60px rgba(0,0,0,.35);
+}
+dialog::backdrop{background:rgba(8,32,52,.55);backdrop-filter:blur(3px)}
+.dlg{padding:22px}
+.dlg .ic{font-size:52px;text-align:center}
+.dlg h3{margin:4px 0 2px;text-align:center;font-size:26px;font-weight:900;color:var(--blue)}
+.dlg .ct{text-align:center;color:var(--muted);font-weight:800;font-size:13.5px;margin-bottom:12px}
+.dlg p{line-height:2;font-weight:600;margin:9px 0;font-size:16px}
+.dlg .ctx{background:var(--gold-soft);border:1.5px dashed var(--gold);border-radius:14px;padding:10px 14px;font-size:14.5px}
+.dlg form{margin-top:16px;text-align:center}
+
+/* ---------- apps / sources / footer ---------- */
+.apps{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px}
+.app{
+  display:flex;gap:13px;align-items:center;background:var(--card);border:2px solid var(--line);
+  border-radius:19px;padding:15px 17px;box-shadow:var(--shadow);color:var(--ink);min-height:76px;
+}
+.app .ic{font-size:36px;line-height:1}
+.app b{display:block;font-size:16.5px;font-weight:900}
+.app span{font-size:13px;color:var(--muted);font-weight:700;line-height:1.6;display:block}
+.app.a0{border-color:var(--green-b);background:var(--green)}
+.app.a1{border-color:var(--amber-b);background:var(--amber)}
+.app.a2{border-color:var(--pink-b);background:var(--pink)}
+.src{line-height:2.1;font-weight:600;font-size:15px}
+.src a{font-weight:800;padding:4px 0;display:inline-block}
+.install{display:flex;gap:12px;flex-wrap:wrap}
+.install div{flex:1 1 240px;background:var(--sky);border:2px solid var(--sky-b);border-radius:17px;padding:14px 16px;line-height:1.95;font-weight:700;font-size:14.5px}
+.install b{color:var(--blue-d)}
+footer{margin-top:36px;text-align:center;color:var(--muted);font-weight:700;font-size:13.5px;line-height:2}
+.amiri{font-family:"Amiri",serif;font-size:19px;color:var(--blue-d)}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <div class="moon" aria-hidden="true">🌙</div>
+    <div>
+      <h1>آخر كلام في تفسير الأحلام</h1>
+      <p class="sub">اكتب حلمك أو أملِه بصوتك… أو ابحث بالرمز · والعلم عند الله</p>
+    </div>
+  </header>
+
+  <div class="pill">
+    <span id="hijri">🌙 …</span>
+    <span class="dev">📱 يشتغل من البروزر على آيفون وأندرويد — من غير تثبيت</span>
+  </div>
+
+  <!-- احكِ حلمك -->
+  <h2 class="sec">احكِ حلمك <span class="hint">كتابة أو صوت</span></h2>
+  <section class="card" aria-label="تفسير حلمك">
+    <label for="dream" style="font-weight:900;display:block;margin-bottom:9px">شفت إيه في المنام؟</label>
+    <textarea id="dream" placeholder="مثال: حلمت إني بسبح في بحر صافي، وبعدين لقيت خاتم دهب، وصحيت مبسوط…"></textarea>
+
+    <div class="feel" id="feel" role="group" aria-label="شعورك في الحلم">
+      <span>شعورك في الحلم:</span>
+      <button type="button" class="chip" data-feel="happy" aria-pressed="false">😊 مبسوط</button>
+      <button type="button" class="chip" data-feel="scared" aria-pressed="false">😨 خايف</button>
+      <button type="button" class="chip" data-feel="sad" aria-pressed="false">😢 حزين</button>
+      <button type="button" class="chip" data-feel="calm" aria-pressed="true">😐 عادي</button>
+    </div>
+
+    <div class="actions">
+      <button type="button" class="btn btn-main" id="go">🔮 فسِّر الحلم</button>
+      <button type="button" class="btn btn-mic" id="mic" aria-pressed="false">🎙️ أملِ بصوتك</button>
+      <button type="button" class="btn btn-ghost" id="clear">مسح</button>
+    </div>
+    <p class="note" id="micNote"></p>
+    <p class="note">التفسير هنا <b>خلاصات منسوبة إلى ابن سيرين والنابلسي</b> تُركَّب على رموز حلمك، والرؤيا تُفسَّر بحسب حال الرائي وسياقها — فهي اجتهاد يُستأنس به، ولا يُبنى عليه قرار، والعلم عند الله تعالى.</p>
+
+    <div id="result" aria-live="polite"></div>
+  </section>
+
+  <!-- ابحث بالرمز -->
+  <h2 class="sec">ابحث بالرمز <span class="hint" id="count"></span></h2>
+  <div class="searchrow">
+    <input type="search" id="q" placeholder="🔍 اكتب رمزًا… ثعبان، بحر، زواج، أسنان…" aria-label="ابحث عن رمز">
+  </div>
+  <div class="cats" id="cats" role="group" aria-label="تصنيفات الرموز"></div>
+  <div class="grid" id="grid"></div>
+
+  <!-- تطبيقاتنا -->
+  <h2 class="sec">تطبيقاتنا</h2>
+  <div class="apps">
+    <a class="app a0" href="https://ayman-mamdoh.github.io/quran-kids/" target="_blank" rel="noopener">
+      <span class="ic">📖</span><span><b>تعليم القرآن</b><span>قراءة وتلاوة وحفظ وتفسير بإذن الله</span></span>
+    </a>
+    <a class="app a1" href="https://ayman-mamdoh.github.io/treasure-house/" target="_blank" rel="noopener">
+      <span class="ic">🏴‍☠️</span><span><b>Treasure House</b><span>ألعاب إنجليزي للصفوف 5–12</span></span>
+    </a>
+    <a class="app a2" href="https://www.youtube.com/@AMinuteOfEnglishWithMrAyman" target="_blank" rel="noopener">
+      <span class="ic">▶️</span><span><b>A Minute of English</b><span>دقيقة إنجليزي مع مستر أيمن</span></span>
+    </a>
+  </div>
+
+  <!-- على شاشتك -->
+  <h2 class="sec">خليه على شاشة موبايلك</h2>
+  <div class="install">
+    <div><b>🍎 آيفون (Safari):</b> دوس زر المشاركة ⬆️ تحت، وبعدين «إضافة إلى الشاشة الرئيسية».</div>
+    <div><b>🤖 أندرويد (Chrome):</b> دوس قائمة ⋮ فوق، وبعدين «إضافة إلى الشاشة الرئيسية» أو «تثبيت التطبيق».</div>
+  </div>
+
+  <!-- المصادر -->
+  <h2 class="sec">المصادر</h2>
+  <section class="card src">
+    خلاصات الرموز مأخوذة بتصرّف من المدونة الكلاسيكية المنسوبة إلى <b>محمد بن سيرين</b> (منتخب الكلام في تفسير الأحلام — ونسبتها إليه مختلف فيها عند أهل العلم) وكتاب <b>تعطير الأنام في تفسير الأحلام</b> لعبد الغني النابلسي. للقراءة الموسّعة:
+    <br>· <a href="https://www.tfseerahlam.com/dream" target="_blank" rel="noopener">رموز تفسير الأحلام — قاموس ابن سيرين والنابلسي</a>
+    <br>· <a href="https://www.athirhermes.com/dreams/library/ibn_sirin" target="_blank" rel="noopener">تفسير الأحلام / منتخب الكلام — المنسوب لابن سيرين</a>
+    <br>· <a href="https://mana.ms/blog/ar/%D8%AA%D9%81%D8%B3%D9%8A%D8%B1-%D8%B1%D8%A4%D9%8A%D8%A9-%D8%A7%D9%84%D9%85%D8%A7%D8%A1-%D9%81%D9%8A-%D8%A7%D9%84%D9%85%D9%86%D8%A7%D9%85" target="_blank" rel="noopener">تفسير رؤية الماء عند ابن سيرين والنابلسي</a>
+    <br>· <a href="https://ruya.co/ar-SA/articles/unlocking-divine-messages-ibn-sirin-dream-interpretation" target="_blank" rel="noopener">منهج ابن سيرين في تفسير الأحلام وأشهر الرموز</a>
+  </section>
+
+  <footer>
+    <div class="amiri">﴿وَقُل رَّبِّ زِدْنِي عِلْمًا﴾</div>
+    آخر كلام في تفسير الأحلام — من تطبيقات مستر أيمن<br>
+    الرؤيا الصالحة من الله، فاحمد الله عليها وحدّث بها من تحب
+  </footer>
+</div>
+
+<dialog id="dlg" aria-labelledby="dlgName">
+  <div class="dlg">
+    <div class="ic" id="dlgIc"></div>
+    <h3 id="dlgName"></h3>
+    <div class="ct" id="dlgCat"></div>
+    <p><span class="tag">ابن سيرين</span><span id="dlgSirin"></span></p>
+    <p><span class="tag nab">النابلسي</span><span id="dlgNab"></span></p>
+    <p class="ctx" id="dlgCtx"></p>
+    <form method="dialog"><button class="btn btn-main" style="flex:none">تمام، فهمت</button></form>
+  </div>
+</dialog>
+
+<script>
+"use strict";
+/* ============ قاعدة الرموز: خلاصات بتصرّف من المدونة المنسوبة لابن سيرين وتعطير الأنام للنابلسي ============ */
+var CATS = ["الكل","الماء والطبيعة","الحيوانات والطيور","الناس والحياة","الجسد والمشاعر","الأفعال والحركة","الأشياء والأماكن"];
+var S = [
+["الماء","💧",1,["ماء","ميه","مياه","شربت","عطش"],"الماء الصافي حياة طيبة وعلم ورزق، وشربه عذبًا طول عمر وطيب عيش؛ والماء الكدر همّ وعسر، والراكد حبس وضيق.","الماء في الأصل حياة وخصب ومال؛ فمن رأى ماءً جاريًا صافيًا نال خيرًا بقدر صفائه، والكدر منه تعب في المعاش.","صفاء الماء أو كدره هو مفتاح التأويل، فانتبه لحاله في الحلم."],
+["البحر","🌊",1,["بحر","محيط","شاطئ","موج","امواج"],"البحر سلطان عظيم أو ملك، فمن رآه صافيًا هادئًا نال من صاحب جاه خيرًا، والشرب منه مال من جهة سلطان.","البحر دنيا واسعة وأهوالها؛ والسباحة فيه دخول في أمر عظيم، والنجاة إلى الشاطئ سلامة من همّ.","هدوء البحر خير من هيجانه، والغرق فيه أشدّ من مجرد رؤيته."],
+["المطر","🌧️",1,["مطر","امطار","شتاء","برق","رعد"],"المطر العام الهادئ رحمة وفرج وبركة وخصب، فإن أحدث خرابًا أو اختصّ مكانًا دون غيره كان ابتلاءً لأهله.","المطر غيث ورحمة وزيادة رزق، والمطر الشديد المضرّ فتنة أو شدة من سلطان.","المطر النافع رحمة، والمطر المدمّر تحذير — بحسب أثره في الحلم."],
+["النهر","🏞️",1,["نهر","جدول","سيل","وادي"],"النهر الصافي رجل كريم أو رزق جارٍ، والشرب منه نيل خير بقدر ما شرب، وعبوره نجاة من كرب.","النهر رجل جليل القدر، وماؤه ماله ومعروفه؛ فمن اغترف منه أصاب من ذلك الرجل خيرًا.","كلما كان النهر أعظم كان الرجل أو الرزق أعظم."],
+["السباحة","🏊",1,["سباحه","اسبج","اعوم","عوم","سبحت"],"من سبح في ماء صافٍ دخل في عمل أو علم ونال منه بقدر مهارته، وإن عجز عن السباحة تعثّر في أمره.","السباحة سعي في طلب الرزق أو العلم؛ والوصول إلى البرّ بلوغ المقصد.","مهارتك في السباحة في الحلم على قدر قدرتك في الأمر الذي تسعى فيه."],
+["الغرق","🆘",1,["غرق","اغرق","غرقت"],"الغرق همّ يغمر الرائي أو انغماس في أمر يثقله، والنجاة منه فرج بعد ضيق.","الغرق في الماء الكدر مصيبة أو دين يثقل، والخروج منه توبة وخلاص.","إن نجوت في الحلم فهي بشارة فرج، فاستبشر."],
+["الشمس","☀️",1,["شمس","شروق","غروب"],"الشمس ملك أو سلطان أو والد؛ وطلوعها ظهور حق أو رفعة، وكسوفها حدث في صاحب الأمر.","الشمس رجل عظيم الشأن، ونورها عدله وهدايته، وغروبها ذهاب سلطان أو تعب.","موضع الشمس وحالها يغيّران التأويل كثيرًا."],
+["القمر","🌕",1,["قمر","هلال","بدر"],"القمر وزير أو عالم أو امرأة جميلة؛ ومن رأى القمر في حجره تزوج أو نال رفعة، والهلال بداية أمر مبارك.","القمر رجل عالم أو ملك دون الشمس قدرًا، وخسوفه نقص في حال من يدل عليه.","الهلال في أوله بشارة ببداية جديدة غالبًا."],
+["النجوم","⭐",1,["نجوم","نجمه","كوكب"],"النجوم أشراف الناس وعلماؤهم، وسقوط نجمة موت عالم أو ذهاب رجل عظيم، ونورها هداية.","النجوم رجال أشراف، ومن ملك نجمة نال شرفًا، واجتماعها اجتماع أهل الخير.","نجمك المضيء وحده غير النجوم المتساقطة."],
+["النار","🔥",1,["نار","حريق","لهب","احترق"],"النار ذات اللهب فتنة أو سلطان أو حرب، والنار المضيئة بلا دخان هداية وخير، وإطفاؤها إخماد فتنة.","النار بشارة أو نذارة بحسب حالها؛ فالدافئة النافعة رزق، والمحرقة المدمّرة بلاء.","نار تدفئك غير نار تلتهم — الأثر هو الحكم."],
+["الجبل","⛰️",1,["جبل","قمه","صعود"],"الجبل رجل عظيم أو أمر صعب؛ وصعوده بلوغ غاية بمشقة، والنزول منه ترك أمر أو انقضاء همّ.","الجبل ملك قاسٍ أو رجل صعب المراس، والوقوف على قمته رفعة بعد تعب.","بلوغ القمة في الحلم بشارة إتمام أمر شاق."],
+["الشجرة","🌳",1,["شجره","شجر","نخله","نخيل"],"الشجرة رجل أو امرأة بحسب ثمرها؛ والشجرة المثمرة رزق وذرية صالحة، واليابسة همّ أو رجل لا خير فيه.","الشجرة ذات الثمر مال وولد، وغرسها عمل صالح يبقى أثره، وقطعها انقطاع رزق.","ثمر الشجرة وحال أوراقها أهم من الشجرة نفسها."],
+["الثعبان","🐍",2,["ثعبان","حيه","افعي","لدغ","لدغني"],"الحية عدو، وقدر عداوته بقدر عظمها وسمّها، ومن قتلها ظفر بعدوه، ولدغتها أذى يصيبه منه ثم ينجو غالبًا.","الثعبان عدو خفي أو امرأة، والثعبان الأبيض عدو ضعيف، والأسود عدو شديد، وامتلاكه مال من عدو.","قتلك للثعبان أو هروبك منه يغيّر الحكم من تحذير إلى ظفر."],
+["العقرب","🦂",2,["عقرب","لدغه"],"العقرب رجل نمّام يطعن في الناس، ولدغتها كلام يؤذي، وقتلها نجاة من ذلك الرجل.","العقرب عدو ضعيف اللسان، ومن رأى عقربًا في ثوبه ففي أهله من يغتابه.","العقرب أذاه باللسان غالبًا لا باليد."],
+["الأسد","🦁",2,["اسد","نمر","فهد","وحش"],"الأسد خصم قوي أو صاحب سلطة؛ ومصارعته منازعة سلطان، والنجاة منه سلامة من عدو قاهر.","الأسد ملك ظالم أو عدو شديد، وركوبه نيل سلطان، والهروب منه نجاة من خوف.","طريقة مواجهتك للأسد أهم من الأسد نفسه."],
+["الكلب","🐶",2,["كلب","كلاب","نباح"],"الكلب رجل لئيم أو خادم، ونباحه كلام سيئ من رجل دنيء، وكلب الحراسة صديق وفيّ يحميك.","الكلب عدو ضعيف أو عبد، وعضّته أذى من سفيه، والكلب الأليف صاحب مخلص.","كلب يحرسك غير كلب يطاردك — الحال يفرّق."],
+["القطة","🐱",2,["قطه","قط","هره"],"القط خادم أو لص من أهل البيت، والقطة الأليفة امرأة لطيفة، وخدشها أذى يسير أو مرض يزول.","القط لص أو خادم خائن، ومن باع قطًا أنفق ماله، والقطة الودودة امرأة حنونة.","ألفة القطة أو شراستها هي مفتاح التأويل."],
+["الحصان","🐴",2,["حصان","فرس","خيل","ركبت"],"الحصان عزّ وشرف وسلطان؛ وركوبه نيل رفعة، والفرس امرأة كريمة، وسقوط الراكب تعثّر في منصبه.","الحصان رجل شريف أو مال، وسرجه رفعة، والحصان الجامح أمر يصعب ضبطه.","حال الحصان من قوة وطاعة على حال أمرك."],
+["الجمل","🐪",2,["جمل","ناقه","ابل","بعير"],"الجمل رجل صبور أو سفر بعيد أو همّ يزول، وركوبه سفر في طلب رزق، وحمله مال يحمله الرائي.","الجمل رجل حمول أو امرأة، وذبحه غنيمة، وضياعه فقدان معين.","الجمل رمز الصبر والحمل الثقيل الذي يُحتمل."],
+["الطيور والحمامة","🕊️",2,["طائر","طيور","حمامه","عصفور","يمامه"],"الطير خبر أو رسول؛ والحمامة امرأة صالحة أو خبر سار، والطير المجهول ملك الموت في بعض التأويلات عند احتضار.","الحمامة امرأة جميلة أو بشارة، وهديلها كلام حسن، والطيور الملوّنة أخبار مفرحة.","نوع الطير وصوته يحددان الخبر خيرًا أو شرًا."],
+["السمك","🐟",2,["سمك","سمكه","صيد","اصطاد"],"السمك الكبير الطري غنيمة ورزق، وصيده من ماء صافٍ خير يناله، والسمك الصغير هموم صغيرة.","السمك مال ورزق إذا عُرف عدده، والمجهول العدد مال من غنيمة، والسمك الميت خسارة.","عدد السمك وحجمه وطزاجته تفاصيل مهمة."],
+["العنكبوت","🕸️",2,["عنكبوت","شبكه","خيوط"],"العنكبوت رجل ضعيف أو امرأة مكّارة، ونسجه وهن في الأمر، وقتله نجاة من مكيدة.","العنكبوت رجل عابد أو ضعيف الحيلة، وبيته وهن لا يثبت، ورؤيته تحذير من اعتماد على ضعيف.","خيوط العنكبوت أوهن البيوت — فلا تعتمد على واهن."],
+["النحل والعسل","🐝",2,["نحل","عسل","دبور"],"النحل رزق وغنيمة وعمل نافع، والعسل شفاء ومال حلال وعلم، ولسعة النحلة أذى يعقبه خير.","النحل قوم أهل خير وبركة، وأكل العسل نيل مال وعلم، وخلية النحل دار عامرة.","العسل وحده بشارة، واللسعة تنبيه يسير."],
+["الفراشة","🦋",2,["فراشه","فراشات"],"الفراشة رجل ضعيف أو خبر خفيف، وتطايرها حول النار انقياد لهوى، وألوانها زينة دنيا زائلة.","الفراشة امرأة أو رجل لا ثبات له، ورؤيتها في بستان فرح قصير.","جمال الفراشة قصير العمر — زينة لا تدوم."],
+["الزواج","💍",3,["زواج","تزوجت","عرس","فرح","عروسه","عريس","خطوبه"],"الزواج في المنام منصب أو عمل جديد بقدر المرأة المتزوَّجة، وللأعزب زواج حقيقي غالبًا، وللمتزوج مسؤولية جديدة.","الزواج عناية من الله أو عقد واتفاق، والزواج من مجهولة دنيا يقبل عليها، ومن معروفة خير منها.","حال الرائي أعزبًا أو متزوجًا يغيّر التأويل جذريًا."],
+["الطلاق","💔",3,["طلاق","طلقت","انفصال"],"الطلاق ترك منصب أو انقطاع أمر، ولمن لا زوجة له فراق همّ، وقد يدل على غنى بعد ضيق في بعض الوجوه.","الطلاق فراق أو ترك عمل، ومن طلّق امرأته استغنى عن أمر كان يثقله.","لا يُحمل الطلاق في المنام على طلاق حقيقي بالضرورة."],
+["الطفل والرضيع","👶",3,["طفل","رضيع","بيبي","ولد صغير","بنت صغيره"],"الطفل همّ يسير ثم فرج، والرضيع بشارة ورزق، وحمل الطفل مسؤولية جديدة، وبكاؤه تنبيه.","الطفل الصغير همّ أو بشارة بحسب حاله؛ فالضاحك فرح، والباكي همّ يزول، واللعب معه سرور.","ضحك الطفل أو بكاؤه هو الحكم."],
+["الحمل والولادة","🤰",3,["حامل","حمل","ولاده","ولدت","انجبت"],"الحمل زيادة في المال أو العمل، وللمرأة ولد أو فرج، والولادة خروج من ضيق إلى سعة.","الحمل همّ يعقبه فرج أو زيادة رزق، والولادة السهلة قضاء حاجة وذهاب كرب.","الولادة في المنام فرج بعد ضيق في أغلب الوجوه."],
+["رؤية الميت","🕯️",3,["ميت","متوفي","جدي","جدتي","ابي المتوفي","امي المتوفيه","رحمه الله"],"رؤية الميت خبر عن حاله أو صلتك به؛ فأخذ شيء منه خير ورزق يأتيك، وإعطاؤه شيئًا قد يدل على نقص، وكلامه حق غالبًا.","الميت إذا رُئي ضاحكًا فهو في نعيم، وإذا أعطى شيئًا فهو رزق، وطلبُه شيئًا حاجة إلى دعاء وصدقة.","الميت في دار الحق لا يكذب — كلامه يُؤخذ بجدية، وادعُ له."],
+["الموت","⚰️",3,["موت","مت","اموت","جنازه","قبر","دفن"],"الموت في المنام طول عمر في كثير من الوجوه، أو توبة وانتقال حال، ومن رأى أنه مات وبُكي عليه نال رفعة.","الموت نقص في الدين أو انتقال من حال إلى حال، والجنازة بشارة أو نذارة بحسب صياحها.","موتك في الحلم لا يعني موتك — غالبًا انتقال حال."],
+["الأسنان","🦷",4,["اسنان","سن","ضرس","انياب"],"الأسنان أهل الرائي وأقاربه؛ وسقوط سن موت قريب أو فراقه، ووجعها همّ من جهة الأهل، وبياضها حسن حالهم.","سقوط الأسنان بلا ألم فراق يسير أو طول عمر، ومع الألم مصيبة في الأقارب، ونبات سن جديد زيادة في الأهل.","أيّ سن سقطت؟ العليا للرجال والسفلى للنساء عند أهل التعبير."],
+["الشعر","💇",4,["شعر","قصيت","حلقت","صلع","لحيه"],"الشعر مال وعزّ؛ وطوله زيادة هيبة، وقصّه في الحج أو العمرة قضاء دين، وحلقه همّ يزول أو ذلّ بحسب الحال.","الشعر الجميل مال وشرف، والشيب وقار، وتساقط الشعر همّ أو نقص مال.","قصّ الشعر برضاك غير سقوطه رغمًا عنك."],
+["الدم","🩸",4,["دم","نزيف","جرح","انجرحت"],"الدم مال حرام أو إثم، وخروجه من الجسد ذهاب همّ أو توبة، ورؤية دم غيرك مال تناله منه.","الدم مال يخرج، فإن كان من جرح فهو نقص، وإن سال بلا ألم ففرج، وتلطخ الثوب به تهمة.","خروج الدم منك أهون من رؤيته على ثيابك."],
+["البكاء","😢",4,["بكاء","ابكي","بكيت","دموع"],"البكاء بلا صياح فرح وفرج، ومع الصياح والعويل مصيبة أو همّ، ودموع الفرح بشارة.","البكاء من خشية الله صلاح، وبكاء الحزن فرج قريب، والنحيب همّ.","بكاء هادئ فرج، وصياح وعويل تحذير."],
+["الضحك","😄",4,["ضحك","اضحك","ضحكت","ابتسم"],"الضحك اليسير سرور وبشارة، والقهقهة همّ أو ندم، وضحك الميت فرح بحاله.","التبسم بشارة خير، والضحك بصوت عالٍ غمّ يعقب سرورًا قصيرًا.","الابتسامة بشارة، والقهقهة تنبيه."],
+["الطيران","🪽",5,["طيران","اطير","طرت","اجنحه"],"الطيران سفر أو رفعة شأن؛ فمن طار إلى السماء نال منصبًا، وإن سقط تعثّر، والطيران بجناحين قوة وسلطان.","الطيران انتقال من حال إلى حال أفضل، والطيران فوق البيوت رفعة على الناس، والعجز عنه تعثّر.","إلى أين طرت؟ وهل وصلت؟ هذا هو السؤال."],
+["السقوط","⬇️",5,["سقوط","اسقط","سقطت","وقعت","هاويه"],"السقوط من علوّ تعثّر في منصب أو أمر، والسقوط في ماء همّ، والنهوض بعده قيام من عثرة.","السقوط انتقال حال إلى أدنى، ومن سقط ثم قام نجا من مصيبة، والسقوط في بئر مكيدة.","نهوضك بعد السقوط بشارة قيام."],
+["المطاردة والهروب","🏃",5,["مطاردة","يطاردني","هربت","اهرب","اجري","خايف من"],"المطاردة همّ يلاحق الرائي أو عدو، والهروب نجاة وطلب سلامة، والإمساك بك وقوع في ما تخشاه.","الهروب من عدو نجاة وأمن، ومن هرب ولم يُدرك نجا من همّه، والمطارد المجهول همّ مؤجل.","نجاتك في الحلم هي الخبر الأهم."],
+["الصلاة والمسجد","🕌",5,["صلاه","اصلي","مسجد","جامع","وضوء","اذان"],"الصلاة قضاء حاجة وصلاح حال، والصلاة في المسجد جماعة خير وبركة، والوضوء توبة وطهارة من همّ.","الصلاة بشارة بقضاء الحوائج، والأذان خبر أو دعوة، ودخول المسجد أمن من خوف.","إتمام الصلاة في الحلم إتمام أمر تسعى فيه."],
+["قراءة القرآن","📖",5,["قران","اقرا","مصحف","سوره","ايات"],"قراءة القرآن صلاح وهداية ورفعة، وحفظه علم يناله، وسماعه بشارة وطمأنينة.","القرآن حكمة وعلم ونجاة، ومن قرأ آية بشارة نال خيرها، والمصحف مال وعلم.","الآية التي قرأتها مفتاح التأويل فتذكّرها."],
+["البيت","🏠",6,["بيت","منزل","دار","شقه","غرفه"],"البيت دنيا الرائي وحاله؛ ودخول بيت جديد جميل تحسّن حال أو زواج، وانهدامه مصيبة في أهله، واتساعه سعة رزق.","البيت امرأة أو دنيا، وبناء البيت زواج أو عمل جديد، والبيت المجهول دار الآخرة في بعض الوجوه.","بيت تعرفه غير بيت مجهول — والمجهول أعمق دلالة."],
+["الباب والمفتاح","🗝️",6,["باب","مفتاح","فتحت","قفل","مغلق"],"الباب رزق أو امرأة أو صاحب أمر؛ وفتحه فرج، والمفتاح نيل حاجة وعلم، والقفل تعسّر يزول بفتحه.","المفتاح رزق وعلم وفتح أبواب الخير، والباب المغلق عسر، وفتحه يسر بعد عسر.","فتح الباب في الحلم فرج — فهل فُتح لك؟"],
+["الطريق والسفر","🧳",6,["طريق","سفر","مسافر","سياره","قطار","طائره","سفينه"],"الطريق المستقيم هداية وصلاح، والسفر انتقال حال أو طلب رزق، والعودة منه سلامة وغنيمة.","السفر كشف حال أو انتقال، والطريق الواسع رزق، والضياع في الطريق حيرة في أمر.","وجهة السفر ووصولك يحددان التأويل."],
+["الذهب والمال","💰",6,["ذهب","فلوس","مال","نقود","فضه","كنز","غني"],"الذهب للرجل همّ أو غرامة في كثير من الوجوه، وللمرأة زينة وخير، والفضة مال حلال ورزق، والكنز غنيمة أو علم.","الذهب مكروه للرجال محمود للنساء، والمال الكثير غنيمة، وإعطاء المال صدقة أو خسارة بحسب الحال.","الذهب للرجل تحذير غالبًا، والفضة بشارة."],
+["الخاتم","💍",6,["خاتم","دبله"],"الخاتم ملك أو امرأة أو ولد؛ ولبسه نيل أمر، وفصّه جمال ذلك الأمر، وضياعه فقدان منصب أو فراق.","الخاتم سلطان أو زوجة، والخاتم الذهبي للرجل همّ، والفضي مال وشرف.","فصّ الخاتم هو روح التأويل."],
+["الملابس","👕",6,["ملابس","ثوب","فستان","لبست","عبايه"],"الثوب الجديد الجميل شرف وحال حسنة أو زواج، والثوب الممزق همّ أو فقر، والأبيض صلاح، والأخضر دين وخير.","الملابس حال الرائي الظاهرة؛ فالجديدة رفعة، والمتسخة همّ، وخلع الثوب فراق أو ترك منصب.","لون الثوب وحاله يختصران التأويل."],
+["الحذاء","👟",6,["حذاء","جزمه","نعل","شبشب"],"الحذاء امرأة أو سفر أو خادم؛ ولبسه زواج أو خروج في حاجة، وضياعه فراق أو تعثّر سفر.","النعل زوجة أو دابة سفر، والمشي حافيًا همّ أو تواضع، والحذاء الجديد بداية طريق.","فردة واحدة ضائعة غير الحذاء كاملًا."],
+["الأكل والخبز","🍞",6,["اكل","خبز","عيش","طعام","جوعان","وليمه"],"الأكل الطيب رزق هنيء، والخبز عيش ومعاش، والوليمة فرح أو دعوة، والجوع طلب حاجة.","الخبز رزق ومعاش، وأكله شبع وغنى، والطعام المجهول رزق من حيث لا يحتسب.","طعم الأكل ولذته على قدر هناء الرزق."],
+["اللبن","🥛",6,["لبن","حليب","اشرب لبن"],"اللبن فطرة وعلم ورزق حلال، وشربه نيل خير، وحلب الدابة مال من امرأة أو عمل.","اللبن مال حلال وعلم نافع، واللبن الحامض همّ يسير، وسكبه خسارة.","اللبن من أصدق رموز الرزق الحلال."],
+["الفاكهة والتمر","🍎",6,["فاكهه","تمر","تفاح","عنب","موز","رطب"],"الفاكهة في موسمها رزق وخير، والتمر مال مدّخر أو علم، والعنب رزق حسن، والتفاح همّة أو ولد.","الثمار رزق بحسب حلاوتها؛ فالحلو خير، والحامض همّ، والتمر غنيمة ومال يبقى.","حلاوة الثمرة هي الحكم."],
+["الورد والزهر","🌹",6,["ورد","ورده","زهر","زهور","بستان"],"الورد امرأة جميلة أو فرح قصير، والبستان عمل صالح أو جنة، وشمّ الورد سرور يعقبه فراق يسير.","الزهر دنيا وزينة، والورد الأحمر فرح، والأبيض بشارة، وذبول الورد انقضاء سرور.","جمال الورد قصير — فاغتنم الفرح ولا تتعلق."],
+["الكتاب","📚",6,["كتاب","كتب","مدرسه","امتحان","دراسه"],"الكتاب خبر أو عهد أو علم؛ وقراءته نيل حاجة، والكتاب المختوم سرّ، والامتحان ابتلاء واختبار حال.","الكتاب قوة وعلم، ومن أخذ كتابًا بيمينه نال بشارة، والدراسة سعي في طلب رفعة.","بأي يد أخذت الكتاب؟ اليمين بشارة."]
+];
+
+/* ============ أدوات النص العربي ============ */
+function norm(t){
+  return (t||"").toLowerCase()
+    .replace(/[ً-ٰٟ]/g,"")
+    .replace(/[إأآا]/g,"ا").replace(/ة/g,"ه").replace(/ى/g,"ي").replace(/ؤ/g,"و").replace(/ئ/g,"ي")
+    .replace(/[^a-z0-9\u0600-\u06FF ]/g," ").replace(/\s+/g," ").trim();
+}
+S.forEach(function(s){ s._k = s[3].map(norm); s._n = norm(s[0]); });
+
+/* ============ التاريخ الهجري ============ */
+try{
+  document.getElementById("hijri").textContent = "🌙 " +
+    new Intl.DateTimeFormat("ar-SA-u-ca-islamic",{day:"numeric",month:"long",year:"numeric"}).format(new Date());
+}catch(e){ document.getElementById("hijri").textContent = "🌙 آخر كلام في تفسير الأحلام"; }
+
+/* ============ شبكة الرموز ============ */
+var grid=document.getElementById("grid"), catsEl=document.getElementById("cats"),
+    qEl=document.getElementById("q"), activeCat=0;
+document.getElementById("count").textContent = S.length + " رمزًا";
+CATS.forEach(function(c,i){
+  var b=document.createElement("button"); b.type="button"; b.className="chip"; b.textContent=c;
+  b.setAttribute("aria-pressed", i===0 ? "true" : "false");
+  b.onclick=function(){ activeCat=i;
+    catsEl.querySelectorAll(".chip").forEach(function(x,j){x.setAttribute("aria-pressed", j===i?"true":"false");});
+    render(); };
+  catsEl.appendChild(b);
+});
+function matches(s,query){
+  if(!query) return true;
+  if(s._n.indexOf(query)>-1) return true;
+  return s._k.some(function(k){ return k.indexOf(query)>-1 || query.indexOf(k)>-1; });
+}
+function render(){
+  var query=norm(qEl.value); grid.innerHTML=""; var shown=0;
+  S.forEach(function(s){
+    if(activeCat && s[2]!==activeCat) return;
+    if(!matches(s,query)) return;
+    shown++;
+    var b=document.createElement("button"); b.type="button";
+    b.className="sym c"+(s[2]-1);
+    b.innerHTML='<span class="ic" aria-hidden="true">'+s[1]+'</span><span class="nm">'+s[0]+'</span><span class="ct">'+CATS[s[2]]+'</span>';
+    b.onclick=function(){ openDlg(s); };
+    grid.appendChild(b);
+  });
+  if(!shown) grid.innerHTML='<div class="empty">لا يوجد رمز بهذا الاسم بعد 🌙<br>جرّب كلمة أقصر، أو احكِ حلمك فوق وسيُلتقط رمزه تلقائيًا.</div>';
+}
+qEl.addEventListener("input",render); render();
+
+/* ============ نافذة الرمز ============ */
+var dlg=document.getElementById("dlg");
+function openDlg(s){
+  document.getElementById("dlgIc").textContent=s[1];
+  document.getElementById("dlgName").textContent=s[0];
+  document.getElementById("dlgCat").textContent=CATS[s[2]];
+  document.getElementById("dlgSirin").textContent=s[4];
+  document.getElementById("dlgNab").textContent=s[5];
+  document.getElementById("dlgCtx").textContent="🧭 "+s[6];
+  if(dlg.showModal) dlg.showModal(); else dlg.setAttribute("open","");
+}
+dlg.addEventListener("click",function(e){ if(e.target===dlg) dlg.close(); });
+
+/* ============ شعور الحلم ============ */
+var feel="calm";
+document.getElementById("feel").addEventListener("click",function(e){
+  var b=e.target.closest(".chip"); if(!b) return; feel=b.dataset.feel;
+  this.querySelectorAll(".chip").forEach(function(x){x.setAttribute("aria-pressed", x===b?"true":"false");});
+});
+var FEEL_TXT={
+  happy:"وشعورك بالفرح في الحلم يقوّي جانب البشارة فيه، فالرؤيا التي تترك في النفس سرورًا تُرجى لها العاقبة الحسنة بإذن الله.",
+  scared:"وشعورك بالخوف لا يعني وقوع الشر؛ فكثير من الرؤى المخيفة تنبيه أو حديث نفس، وقد قال أهل التعبير: الرؤيا على ما تُفسَّر، ففسّرها على الخير واستعذ بالله من شرها ولا تحدّث بها أحدًا.",
+  sad:"وحزنك في الحلم قد يكون تفريغًا لهمٍّ تحمله في يقظتك، وغالبًا يعقبه فرج؛ فالبكاء والحزن في المنام عند أهل التعبير مظنة الفرج القريب.",
+  calm:"وهدوء شعورك في الحلم يجعل الرؤيا أقرب إلى الرؤيا الصادقة التي تُقرأ رموزها على ظاهرها عند أهل التعبير."
+};
+
+/* ============ تفسير الحلم ============ */
+var dreamEl=document.getElementById("dream"), resultEl=document.getElementById("result");
+function esc(t){return t.replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c];});}
+document.getElementById("go").onclick=function(){
+  var raw=dreamEl.value.trim(), text=" "+norm(raw)+" ";
+  if(raw.length<4){
+    resultEl.className="show";
+    resultEl.innerHTML='<div class="verdict"><h3>🌙 احكِ الحلم أولًا</h3><p>اكتب ما رأيته بجملة أو جملتين — ماذا رأيت؟ ومن كان معك؟ وكيف انتهى الحلم؟ — أو دوس 🎙️ وأملِه بصوتك.</p></div>';
+    resultEl.scrollIntoView({behavior:"smooth",block:"nearest"}); return;
+  }
+  var found=[];
+  S.forEach(function(s){
+    var hit=s._k.some(function(k){ return k.length>1 && text.indexOf(k)>-1; });
+    if(hit) found.push(s);
+  });
+  var html="";
+  if(found.length){
+    var names=found.map(function(s){return "«"+s[0]+"»";}).join(" و");
+    html+='<div class="verdict"><h3>🌙 آخر كلام في حلمك</h3><p>'+
+      "حلمك يدور حول "+names+". "+
+      "عند أهل التعبير لا يُقرأ الرمز وحده، بل في سياقه وبحسب حال الرائي؛ فخذ من كل رمز ما يوافق حالك، واترك ما لا يوافقها. "+
+      FEEL_TXT[feel]+
+      " والخلاصة: ما كان في حلمك من خير فاحمد الله عليه واستبشر، وما كان من تحذير فاجعله تنبيهًا لطيفًا لا خوفًا مقيمًا — فالعلم عند الله تعالى وحده.</p>"+
+      '<div class="actions"><button type="button" class="btn btn-ghost" id="copyBtn">📋 انسخ التفسير</button></div></div>';
+    html+='<div class="sym-found">'+found.map(function(s){
+      return '<article class="found"><h4><span aria-hidden="true">'+s[1]+'</span>'+esc(s[0])+'</h4>'+
+        '<p><span class="tag">ابن سيرين</span>'+esc(s[4])+'</p>'+
+        '<p><span class="tag nab">النابلسي</span>'+esc(s[5])+'</p>'+
+        '<p style="color:var(--muted);font-size:14px">🧭 '+esc(s[6])+'</p></article>';
+    }).join("")+"</div>";
+  }else{
+    html+='<div class="verdict"><h3>🌙 لم نلتقط رمزًا معروفًا بعد</h3><p>'+
+      "حلمك كما كتبته لا يحمل رمزًا من رموز قاموسنا ("+S.length+" رمزًا) بصيغته الحالية. "+
+      "جرّب أن تذكر الأشياء بأسمائها الصريحة: بحر، ثعبان، بيت، زواج، أسنان… أو تصفّح الرموز تحت واختر أقربها لما رأيت. "+
+      FEEL_TXT[feel]+"</p></div>";
+  }
+  resultEl.innerHTML=html; resultEl.className="show";
+  resultEl.scrollIntoView({behavior:"smooth",block:"start"});
+  var cb=document.getElementById("copyBtn");
+  if(cb) cb.onclick=function(){
+    var plain="آخر كلام في تفسير الأحلام\nحلمي: "+raw+"\n\n"+
+      found.map(function(s){return s[1]+" "+s[0]+"\nابن سيرين: "+s[4]+"\nالنابلسي: "+s[5];}).join("\n\n")+
+      "\n\nوالعلم عند الله تعالى.";
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(plain).then(function(){cb.textContent="✅ اتنسخ";},
+        function(){cb.textContent="انسخه يدويًا من الشاشة";});
+    }else cb.textContent="انسخه يدويًا من الشاشة";
+  };
+};
+document.getElementById("clear").onclick=function(){
+  dreamEl.value=""; resultEl.className=""; resultEl.innerHTML=""; dreamEl.focus();
+};
+
+/* ============ الإملاء الصوتي ============ */
+var micBtn=document.getElementById("mic"), micNote=document.getElementById("micNote");
+var SR=window.SpeechRecognition||window.webkitSpeechRecognition, rec=null, listening=false;
+if(!SR){
+  micNote.innerHTML="🎙️ <b>الصوت:</b> متصفحك الحالي لا يدعم الإملاء الصوتي داخل الصفحة (شائع في Safari على آيفون). الحل: دوس داخل مربع الكتابة واستخدم زر الميكروفون في لوحة مفاتيح الموبايل نفسه — هيكتب كلامك بالعربي على طول. وعلى أندرويد/Chrome زر «أملِ بصوتك» يشتغل مباشرة.";
+}
+micBtn.onclick=function(){
+  if(!SR){ dreamEl.focus(); micNote.scrollIntoView({behavior:"smooth",block:"nearest"}); return; }
+  if(listening){ rec.stop(); return; }
+  rec=new SR(); rec.lang="ar-EG"; rec.interimResults=true; rec.continuous=true;
+  var base=dreamEl.value?dreamEl.value.replace(/\s+$/,"")+" ":"";
+  rec.onstart=function(){ listening=true; micBtn.classList.add("rec");
+    micBtn.textContent="⏹️ بسمعك… دوس للإيقاف"; micBtn.setAttribute("aria-pressed","true"); };
+  rec.onresult=function(e){
+    var final="",interim="";
+    for(var i=0;i<e.results.length;i++){
+      if(e.results[i].isFinal) final+=e.results[i][0].transcript;
+      else interim+=e.results[i][0].transcript;
+    }
+    dreamEl.value=base+final+interim;
+  };
+  rec.onerror=function(e){
+    micNote.innerHTML = e.error==="not-allowed"
+      ? "🎙️ الميكروفون مرفوض. اسمح للمتصفح باستخدام الميكروفون من إعدادات الموقع، أو استخدم ميكروفون لوحة المفاتيح."
+      : "🎙️ تعذّر الإملاء الصوتي الآن ("+esc(e.error||"خطأ")+"). جرّب تاني أو اكتب حلمك.";
+  };
+  rec.onend=function(){ listening=false; micBtn.classList.remove("rec");
+    micBtn.textContent="🎙️ أملِ بصوتك"; micBtn.setAttribute("aria-pressed","false"); };
+  try{ rec.start(); }catch(e){ micNote.textContent="🎙️ تعذّر بدء الإملاء الصوتي في هذا المتصفح."; }
+};
+</script>
+</body>
+</html>
